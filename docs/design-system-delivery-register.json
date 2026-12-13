@@ -1,0 +1,253 @@
+{
+  "baseline": "d07a88e8e8cfccad50af028502084719e02234cd",
+  "scope": "delivery-focused geometry consolidation; not full cascade audit",
+  "dimensionPrimitives": [
+    {
+      "token": "--dim-neg-8",
+      "mm": -8
+    },
+    {
+      "token": "--dim-neg-5",
+      "mm": -5
+    },
+    {
+      "token": "--dim-neg-4",
+      "mm": -4
+    },
+    {
+      "token": "--dim-neg-2",
+      "mm": -2
+    },
+    {
+      "token": "--dim-0-176388889",
+      "mm": 0.176388889
+    },
+    {
+      "token": "--dim-0-176389",
+      "mm": 0.176389
+    },
+    {
+      "token": "--dim-0-264583333",
+      "mm": 0.264583333
+    },
+    {
+      "token": "--dim-1-5",
+      "mm": 1.5
+    },
+    {
+      "token": "--dim-2",
+      "mm": 2
+    },
+    {
+      "token": "--dim-4",
+      "mm": 4
+    },
+    {
+      "token": "--dim-5",
+      "mm": 5
+    },
+    {
+      "token": "--dim-6",
+      "mm": 6
+    },
+    {
+      "token": "--dim-8",
+      "mm": 8
+    },
+    {
+      "token": "--dim-9",
+      "mm": 9
+    },
+    {
+      "token": "--dim-10",
+      "mm": 10
+    },
+    {
+      "token": "--dim-10-5",
+      "mm": 10.5
+    },
+    {
+      "token": "--dim-12",
+      "mm": 12
+    },
+    {
+      "token": "--dim-13-5",
+      "mm": 13.5
+    },
+    {
+      "token": "--dim-14",
+      "mm": 14
+    },
+    {
+      "token": "--dim-15",
+      "mm": 15
+    },
+    {
+      "token": "--dim-16",
+      "mm": 16
+    },
+    {
+      "token": "--dim-17",
+      "mm": 17
+    },
+    {
+      "token": "--dim-18",
+      "mm": 18
+    },
+    {
+      "token": "--dim-22",
+      "mm": 22
+    },
+    {
+      "token": "--dim-22-35",
+      "mm": 22.35
+    },
+    {
+      "token": "--dim-23",
+      "mm": 23
+    },
+    {
+      "token": "--dim-24",
+      "mm": 24
+    },
+    {
+      "token": "--dim-25",
+      "mm": 25
+    },
+    {
+      "token": "--dim-27",
+      "mm": 27
+    },
+    {
+      "token": "--dim-28",
+      "mm": 28
+    },
+    {
+      "token": "--dim-30",
+      "mm": 30
+    },
+    {
+      "token": "--dim-32",
+      "mm": 32
+    },
+    {
+      "token": "--dim-33",
+      "mm": 33
+    },
+    {
+      "token": "--dim-35",
+      "mm": 35
+    },
+    {
+      "token": "--dim-36",
+      "mm": 36
+    },
+    {
+      "token": "--dim-37-75",
+      "mm": 37.75
+    },
+    {
+      "token": "--dim-39",
+      "mm": 39
+    },
+    {
+      "token": "--dim-40",
+      "mm": 40
+    },
+    {
+      "token": "--dim-42",
+      "mm": 42
+    },
+    {
+      "token": "--dim-46",
+      "mm": 46
+    },
+    {
+      "token": "--dim-52",
+      "mm": 52
+    },
+    {
+      "token": "--dim-55",
+      "mm": 55
+    },
+    {
+      "token": "--dim-62",
+      "mm": 62
+    },
+    {
+      "token": "--dim-64",
+      "mm": 64
+    },
+    {
+      "token": "--dim-72",
+      "mm": 72
+    },
+    {
+      "token": "--dim-82",
+      "mm": 82
+    },
+    {
+      "token": "--dim-94",
+      "mm": 94
+    },
+    {
+      "token": "--dim-101-25",
+      "mm": 101.25
+    },
+    {
+      "token": "--dim-118",
+      "mm": 118
+    },
+    {
+      "token": "--dim-162",
+      "mm": 162
+    },
+    {
+      "token": "--dim-174",
+      "mm": 174
+    },
+    {
+      "token": "--dim-180",
+      "mm": 180
+    },
+    {
+      "token": "--dim-206",
+      "mm": 206
+    },
+    {
+      "token": "--dim-231",
+      "mm": 231
+    },
+    {
+      "token": "--dim-258",
+      "mm": 258
+    },
+    {
+      "token": "--dim-264",
+      "mm": 264
+    },
+    {
+      "token": "--dim-272",
+      "mm": 272
+    },
+    {
+      "token": "--dim-297",
+      "mm": 297
+    }
+  ],
+  "replacedOccurrences": {
+    "css/profile.css": 25,
+    "css/components.css": 143,
+    "css/tokens.css": 45
+  },
+  "ownership": {
+    "css/profile.css": "font assets, base physical tokens, viewer and page architecture",
+    "css/components.css": "component families and existing compositions",
+    "css/tokens.css": "semantic aliases, proportional dimension primitives and V3.1 variants"
+  },
+  "open": [
+    "full selector/cascade and unused token audit",
+    "original founder portrait and ORVEAX mark",
+    "final owner approval"
+  ]
+}
