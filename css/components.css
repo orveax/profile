@@ -158,3 +158,27 @@
 .cp-signature .signature-markets{inset-block-start:calc(264 * var(--mm));padding-block-start:calc(6 * var(--mm));border-block-start:var(--component-border) solid var(--page-rule);}
 /* Keep print roles canonical; no adaptive text shrink. */
 @media print{.entity-layout .cf03 .type-metric{font-size:var(--type-display-size);}}
+
+/* CP-HTML-09 — measured fit remediation, no font shrink.
+   Prevent flex compression of intrinsic card content, then recover physical
+   space on dense pages with canonical compact gaps/padding. */
+.cp-page-body .page-content > * { flex-shrink:0; }
+.cp-page-body .page-content .hero-panel { flex-shrink:0; }
+#page-08 .cp-page-body { gap:calc(6 * var(--mm)); }
+#page-08 .page-content { gap:calc(4 * var(--mm)); }
+#page-08 .hero-panel { min-block-size:0; padding:calc(6 * var(--mm)); gap:calc(2 * var(--mm)); }
+#page-08 .hero-panel .cp-icon { inline-size:calc(10 * var(--mm)); block-size:calc(10 * var(--mm)); }
+#page-08 .section-block { gap:calc(2 * var(--mm)); }
+#page-08 .section-block .cp-card { padding:calc(4 * var(--mm)); gap:calc(2 * var(--mm)); }
+#page-17 .entity-layout { gap:calc(6 * var(--mm)); }
+#page-17 .entity-layout .hero-panel { min-block-size:calc(40 * var(--mm)); padding:calc(6 * var(--mm)); gap:calc(2 * var(--mm)); }
+#page-17 .entity-layout .hero-panel .cp-icon { inline-size:calc(10 * var(--mm)); block-size:calc(10 * var(--mm)); }
+#page-17 .entity-layout .section-block .cp-card { padding:calc(4 * var(--mm)); }
+#page-07 .page-content { gap:calc(4 * var(--mm)); }
+#page-07 .hero-panel { padding:calc(6 * var(--mm)); gap:calc(2 * var(--mm)); }
+#page-07 .hero-panel .cp-icon { inline-size:calc(10 * var(--mm)); block-size:calc(10 * var(--mm)); }
+#page-07 .page-content .cp-grid .cp-card { padding:calc(4 * var(--mm)); }
+#page-11 .page-content { gap:calc(4 * var(--mm)); }
+#page-11 .hero-panel { padding:calc(6 * var(--mm)); gap:calc(2 * var(--mm)); }
+#page-11 .hero-panel .cp-icon { inline-size:calc(10 * var(--mm)); block-size:calc(10 * var(--mm)); }
+#page-11 .section-block .cp-card { padding:calc(6 * var(--mm)); }
