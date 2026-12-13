@@ -128,3 +128,15 @@
 .cp-page .inner-footer .numeric{font-size:var(--page-number-preview-size);color:var(--role-number-color)}
 .entity-layout .cf03 .type-metric{font-size:var(--metric-identifier-size)}
 @media print{.sheet{--page-number-preview-size:var(--type-footer-size);--brand-header-size:var(--type-component-title-size);--metric-identifier-size:var(--type-display-size)}}
+
+/* Final editorial fit: use existing semantic tokens and avoid oversized blank areas. */
+#page-04 .founder-copy{gap:var(--paragraph-gap)}
+#page-04 .founder-statement{min-block-size:var(--dim-46)!important;padding:var(--standard-pad)}
+#page-05 .strategy-block{min-block-size:var(--dim-39);padding:var(--standard-pad)}
+#page-05 .value-grid .cp-card{min-block-size:var(--dim-28)}
+#page-10 .page-content{gap:var(--card-gap)}
+#page-11 .market-label{justify-content:center}
+#page-13 .process-flow .cp-card{padding:var(--compact-pad)}
+#page-16 .industrial-grid .cp-card{min-block-size:var(--dim-22)}
+#page-24 .digital-grid .cp-card{padding:var(--compact-pad)}
+.cp-page-body .page-content .cp-heading{min-inline-size:0}.cp-heading h3{min-inline-size:0;overflow-wrap:anywhere}.cp-page-body .cp-grid>*{min-inline-size:0}
