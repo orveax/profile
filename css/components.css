@@ -100,3 +100,14 @@
 .leadership-plate .organization > .cp-heading{position:absolute;inset-inline-start:0;inset-block-start:31cqw;}
 .leadership-plate .organization > .cp-heading h3{position:static;margin:0;}
 .leadership-plate .organization > .cp-heading .cp-icon{color:var(--brand-teal);}
+
+/* CP-HTML-06: original brand asset binding; review only. No CSS recoloring. */
+.signature-layout .cover-header .brand-lockup { display:block; flex:none; inline-size:calc(64 * var(--mm)); }
+.signature-layout .cover-header .brand-lockup img { display:block; inline-size:100%; block-size:auto; aspect-ratio:870.11 / 322.72; object-fit:contain; filter:none; transform:none; }
+.inner-header .brand-compact { display:flex; align-items:center; gap:calc(2 * var(--mm)); color:var(--page-foreground); }
+.inner-header .brand-compact img { inline-size:calc(9 * var(--mm)); block-size:auto; aspect-ratio:410.11 / 410.38; object-fit:contain; filter:none; transform:none; }
+/* Candidate media only with visible qualifier and verified rights. No image fallback generated. */
+.cf09 .cp-photo { max-inline-size:100%; }
+.cf09 .cp-photo-caption { display:block; margin-block-start:calc(2 * var(--mm)); color:var(--component-secondary,var(--text-secondary)); }
+.cf09[data-media-status="illustrative"] .cp-photo-caption { font-weight:var(--type-label-weight); }
+.cf10 .cp-logo-slot img { filter:none; transform:none; }
