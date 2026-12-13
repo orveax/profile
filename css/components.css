@@ -89,21 +89,6 @@
 /* CF12 Statement */
 .cf12{display:flex;flex-direction:column;gap:var(--dim-4);}
 .cf12 :is(h1,h2,p){margin:0;}
-/* Legacy P08: only normalize component details; retain reporting layout until
-   P08/P09 reconstruction. Do not apply a generic grid to its existing chart. */
-.leadership-plate .org-card,.leadership-plate .adviser{border-radius:var(--dim-2);box-shadow:none;}
-.leadership-plate .operator-team .org-card,.leadership-plate .adviser{border-width:var(--dim-0-176388889);}
-.leadership-plate .adviser{border-style:dashed;}
-.leadership-plate .line{background:var(--neutral-text);}
-.leadership-plate :is(.line-root,.line-right,.line-left,.line-team-right,.line-team-left,.stem-1,.stem-2,.stem-3,.stem-4){inline-size:var(--dim-0-264583333);}
-.leadership-plate :is(.line-main,.line-team-right-rule,.line-team-left-rule){block-size:var(--dim-0-264583333);}
-.leadership-plate .organization > .cp-heading{position:absolute;inset-inline-start:0;inset-block-start:31cqw;}
-.leadership-plate .organization > .cp-heading h3{position:static;margin:0;}
-.leadership-plate .organization > .cp-heading .cp-icon{color:var(--brand-teal);}
-
-/* CP-HTML-06: original brand asset binding; review only. No CSS recoloring. */
-.signature-layout .cover-header .brand-lockup { display:block; flex:none; inline-size:var(--dim-64); }
-.signature-layout .cover-header .brand-lockup img { display:block; inline-size:100%; block-size:auto; aspect-ratio:870.11 / 322.72; object-fit:contain; filter:none; transform:none; }
 .inner-header .brand-compact { display:flex; align-items:center; gap:var(--dim-2); color:var(--page-foreground); }
 .inner-header .brand-compact img { inline-size:var(--dim-9); block-size:auto; aspect-ratio:410.11 / 410.38; object-fit:contain; filter:none; transform:none; }
 /* Candidate media only with visible qualifier and verified rights. No image fallback generated. */
@@ -114,7 +99,7 @@
 
 /* CP-HTML-08 — actual 28-page HTML review. All dimensions derive from sheet width. */
 .cp-page .inner-header{display:flex;align-items:center;justify-content:space-between;gap:var(--gutter);color:var(--page-foreground);}
-.cp-page .brand-compact{font-size:2.351852cqw;}
+.cp-page .brand-compact{font-size:var(--preview-component-title);}
 .cp-page-body{display:flex;flex-direction:column;gap:var(--dim-8);}
 .cp-page-body .page-title{flex:none;gap:var(--dim-4);}
 .cp-page-body .page-content{display:flex;flex-direction:column;gap:var(--dim-6);flex:1;min-block-size:0;}
@@ -140,7 +125,7 @@
 .org-tree .cp-node h3{text-align:center;}
 .entity-layout{display:flex;flex-direction:column;gap:var(--dim-8);}
 .entity-layout .hero-panel{min-block-size:var(--dim-55);}
-.entity-layout .cf03 .type-metric{font-size:5.71164cqw;}
+.entity-layout .cf03 .type-metric{font-size:var(--preview-display);}
 .process-list{display:flex;flex-direction:column;gap:var(--dim-4);}
 .process-list .cp-process-marker{background:var(--brand-dark);color:var(--brand-white);border-radius:50%;}
 .enablement-list .enablement-row{display:flex;flex-direction:row;align-items:center;gap:var(--dim-8);min-block-size:var(--dim-42);}
