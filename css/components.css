@@ -1,0 +1,102 @@
+/* CP-HTML-05 | Notion CF01–CF12. Shared components for the A4 HTML review.
+   No local palette or font family; geometry derives from CP-HTML-02/04.
+   All icon strokes are in viewBox units; connectors use physical pt. */
+.inner-layout,.signature-layout {
+  --component-pad:calc(6 * var(--mm));
+  --component-radius:calc(2 * var(--mm));
+  --component-border:calc(.176388889 * var(--mm));
+  --connector:calc(.264583333 * var(--mm));
+  --component-bg:var(--neutral-surface);
+  --component-fg:var(--brand-dark);
+  --component-secondary:var(--neutral-text);
+  --component-line:var(--neutral-border);
+  --component-icon:var(--brand-teal);
+}
+.sheet[data-theme="dark"] :is(.inner-layout,.signature-layout) {
+  --component-bg:var(--brand-dark);
+  --component-fg:var(--brand-white);
+  --component-secondary:var(--brand-white);
+  --component-line:var(--brand-teal);
+  --component-icon:var(--brand-yellow);
+}
+.cp-component {min-inline-size:0;box-sizing:border-box;break-inside:avoid;}
+.cp-component[data-size="compact"]{--component-pad:calc(4 * var(--mm));}
+.cp-component[data-size="standard"]{--component-pad:calc(6 * var(--mm));}
+.cp-component[data-size="feature"]{--component-pad:calc(8 * var(--mm));}
+.cp-component[data-theme="dark"]{--component-bg:var(--brand-dark);--component-fg:var(--brand-white);--component-secondary:var(--brand-white);--component-line:var(--brand-teal);--component-icon:var(--brand-yellow);}
+.cp-component[data-theme="light"]{--component-bg:var(--neutral-surface);--component-fg:var(--brand-dark);--component-secondary:var(--neutral-text);--component-line:var(--neutral-border);--component-icon:var(--brand-teal);}
+.cp-icon {display:inline-block;flex:none;inline-size:calc(5 * var(--mm));block-size:calc(5 * var(--mm));color:var(--component-icon,var(--page-icon));vertical-align:middle;overflow:visible;}
+.cp-icon[data-size="feature"]{inline-size:calc(10 * var(--mm));block-size:calc(10 * var(--mm));}
+.cp-icon[data-size="hero"]{inline-size:calc(22 * var(--mm));block-size:calc(22 * var(--mm));}
+[dir="rtl"] .cp-icon[data-directional="true"]{transform:scaleX(-1);}
+.cp-heading{display:flex;align-items:center;gap:calc(2 * var(--mm));min-inline-size:0;}
+.cp-heading > :is(h1,h2,h3,h4,p){margin:0;min-inline-size:0;}
+.cp-accent{display:block;background:var(--brand-yellow);inline-size:calc(25 * var(--mm));block-size:calc(1.5 * var(--mm));flex:none;}
+.cp-stack{display:flex;flex-direction:column;gap:calc(4 * var(--mm));}
+.cp-grid{display:grid;grid-template-columns:repeat(var(--columns,2),minmax(0,1fr));gap:var(--gutter);align-items:stretch;}
+.cp-grid[data-columns="1"]{--columns:1;}
+.cp-grid[data-columns="2"]{--columns:2;}
+.cp-grid[data-columns="3"]{--columns:3;}
+.cp-grid[data-columns="4"]{--columns:4;}
+.cp-grid > *{min-inline-size:0;}
+.cp-card{display:flex;flex-direction:column;gap:calc(4 * var(--mm));padding:var(--component-pad);border:var(--component-border) solid var(--component-line);border-radius:var(--component-radius);background:var(--component-bg);color:var(--component-fg);box-shadow:none;}
+.cp-card :is(h2,h3,h4,p,figure){margin:0;}
+.cp-card .type-body-secondary,.cp-card .type-caption{color:var(--component-secondary);}
+.cp-card[data-layout="horizontal"]{flex-direction:row;align-items:center;}
+.cp-card[data-layout="horizontal"] .cp-stack{flex:1;min-inline-size:0;}
+/* CF01 Chrome reuses CP-HTML-04. */
+.cf01 .type-footer{color:var(--page-foreground);}
+/* CF02 Editorial */
+.cf02{display:flex;flex-direction:column;gap:calc(4 * var(--mm));}
+.cf02 :is(h1,h2,h3,p,blockquote){margin:0;}
+.cf02 .cp-accent{margin-block-start:calc(-2 * var(--mm));}
+/* CF03 Metric: no clipped labels or synthetic emphasis. */
+.cf03{padding:calc(4 * var(--mm));gap:calc(2 * var(--mm));}
+.cf03 .type-metric{direction:ltr;unicode-bidi:isolate;text-align:start;}
+.cf03 .type-caption{color:var(--component-secondary);}
+/* CF04 Capability; icons next to titles, never floating over copy. */
+.cf04 .cp-heading{align-items:center;}
+.cf04 .cp-heading .type-component-title{flex:1;}
+/* CF05 People: original portrait only, optional absence with approved fallback. */
+.cf05 .cp-portrait{aspect-ratio:4/5;inline-size:100%;object-fit:cover;object-position:center;border-radius:var(--component-radius);display:block;}
+.cf05[data-layout="horizontal"] .cp-portrait{inline-size:calc(28 * var(--mm));flex:none;}
+/* CF06 Timeline */
+.cf06{display:flex;flex-direction:column;gap:calc(8 * var(--mm));}
+.cf06 .cp-step{position:relative;display:grid;grid-template-columns:calc(10 * var(--mm)) minmax(0,1fr);gap:calc(4 * var(--mm));align-items:start;}
+.cf06 .cp-marker{position:relative;z-index:1;inline-size:calc(10 * var(--mm));block-size:calc(10 * var(--mm));display:grid;place-items:center;background:var(--brand-teal);color:var(--brand-white);border-radius:50%;}
+.cf06 .cp-step:not(:last-child)::before{content:"";position:absolute;inset-inline-start:calc(5 * var(--mm));inset-block:calc(10 * var(--mm)) calc(-8 * var(--mm));border-inline-start:var(--connector) solid var(--page-rule);}
+/* CF07 Architecture: connections are explicit, not inferred between nodes. */
+.cf07 .cp-node{padding:calc(4 * var(--mm));text-align:center;display:flex;flex-direction:column;align-items:center;gap:calc(2 * var(--mm));}
+.cf07 .cp-node[data-relation="advisory"]{border-style:dashed;}
+.cf07 .cp-levels{display:flex;flex-direction:column;gap:calc(8 * var(--mm));}
+.cf07 .cp-connector{display:block;inline-size:0;block-size:calc(8 * var(--mm));border-inline-start:var(--connector) solid var(--page-rule);margin-inline:auto;}
+.cf07 .cp-process-step{display:grid;grid-template-columns:calc(15 * var(--mm)) minmax(0,1fr);gap:calc(4 * var(--mm));padding:calc(6 * var(--mm));align-items:center;}
+.cf07 .cp-process-marker{inline-size:calc(15 * var(--mm));block-size:calc(15 * var(--mm));display:grid;place-items:center;}
+/* CF08 Entity: exact body budget only for approved media variant. */
+.cf08[data-layout="full-media"]{display:grid;grid-template-rows:calc(36 * var(--mm)) calc(101.25 * var(--mm)) calc(32 * var(--mm)) calc(37.75 * var(--mm));gap:calc(8 * var(--mm));}
+.cf08[data-layout="full-media"] > *{min-block-size:0;min-inline-size:0;}
+/* CF09 Media */
+.cf09{margin:0;}
+.cf09 .cp-photo{display:block;inline-size:100%;aspect-ratio:16/9;object-fit:cover;object-position:center;border-radius:var(--component-radius);}
+.cf09 .cp-logo{display:block;inline-size:100%;block-size:100%;object-fit:contain;object-position:center;}
+/* CF10 Portfolio */
+.cf10{display:flex;flex-direction:column;gap:calc(12 * var(--mm));}
+.cf10 .cp-logo-slot{display:grid;place-items:center;padding:calc(4 * var(--mm));background:var(--brand-white);border-radius:var(--component-radius);}
+.cf10 .cp-logo-slot img{display:block;max-inline-size:100%;max-block-size:100%;object-fit:contain;}
+/* CF11 Evidence: plain qualification; no implied certification. */
+.cf11{color:var(--component-secondary);line-height:var(--type-caption-leading);}
+.cf11 p{margin:0;}
+/* CF12 Statement */
+.cf12{display:flex;flex-direction:column;gap:calc(4 * var(--mm));}
+.cf12 :is(h1,h2,p){margin:0;}
+/* Legacy P08: only normalize component details; retain reporting layout until
+   P08/P09 reconstruction. Do not apply a generic grid to its existing chart. */
+.leadership-plate .org-card,.leadership-plate .adviser{border-radius:calc(2 * var(--mm));box-shadow:none;}
+.leadership-plate .operator-team .org-card,.leadership-plate .adviser{border-width:calc(.176388889 * var(--mm));}
+.leadership-plate .adviser{border-style:dashed;}
+.leadership-plate .line{background:var(--neutral-text);}
+.leadership-plate :is(.line-root,.line-right,.line-left,.line-team-right,.line-team-left,.stem-1,.stem-2,.stem-3,.stem-4){inline-size:calc(.264583333 * var(--mm));}
+.leadership-plate :is(.line-main,.line-team-right-rule,.line-team-left-rule){block-size:calc(.264583333 * var(--mm));}
+.leadership-plate .organization > .cp-heading{position:absolute;inset-inline-start:0;inset-block-start:31cqw;}
+.leadership-plate .organization > .cp-heading h3{position:static;margin:0;}
+.leadership-plate .organization > .cp-heading .cp-icon{color:var(--brand-teal);}
