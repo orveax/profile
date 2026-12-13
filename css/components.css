@@ -182,3 +182,27 @@
 #page-11 .hero-panel { padding:calc(6 * var(--mm)); gap:calc(2 * var(--mm)); }
 #page-11 .hero-panel .cp-icon { inline-size:calc(10 * var(--mm)); block-size:calc(10 * var(--mm)); }
 #page-11 .section-block .cp-card { padding:calc(6 * var(--mm)); }
+
+/* CP-HTML-09.2 — editorial composition refinement. Maintain canonical typography. */
+#page-10 .page-content,#page-18 .page-content,#page-24 .page-content{gap:calc(4 * var(--mm));}
+#page-10 .hero-panel,#page-18 .hero-panel,#page-24 .hero-panel{padding:calc(6 * var(--mm));gap:calc(2 * var(--mm));min-block-size:0;}
+#page-10 .hero-panel .cp-icon,#page-18 .hero-panel .cp-icon,#page-24 .hero-panel .cp-icon{inline-size:calc(10 * var(--mm));block-size:calc(10 * var(--mm));}
+#page-10 .page-content > .cp-card:not(.hero-panel),#page-24 .page-content > .cp-card:not(.hero-panel){padding:calc(4 * var(--mm));gap:calc(2 * var(--mm));}
+#page-10 .cp-grid .cp-card,#page-24 .cp-grid .cp-card{padding:calc(4 * var(--mm));gap:calc(2 * var(--mm));}
+#page-11 .page-content .cp-grid .cp-card{padding:calc(4 * var(--mm));}
+#page-11 .page-content .cp-grid .cp-heading{align-items:flex-start;}
+#page-18 .cp-grid .cp-card{padding:calc(4 * var(--mm));gap:calc(2 * var(--mm));}
+/* Visual rhythm: allocate available space to meaningful editorial groups, never filler. */
+#page-02 .page-content > .hero-panel{min-block-size:calc(82 * var(--mm));}
+#page-02 .section-block .cp-card{min-block-size:calc(27 * var(--mm));justify-content:center;}
+#page-06 .journey{flex:1;justify-content:space-between;}
+#page-06 .journey .cp-step:not(:last-child)::before{inset-block-end:calc(-8 * var(--mm));}
+#page-20 .page-content > .hero-panel{min-block-size:calc(64 * var(--mm));}
+#page-21 .page-content > .section-block{padding-block-end:calc(4 * var(--mm));border-block-end:var(--component-border) solid var(--page-rule);}
+#page-23 .page-content > .hero-panel{min-block-size:calc(62 * var(--mm));}
+#page-26 .page-content > .cp-grid{flex:1;grid-auto-rows:1fr;}
+#page-27 .enablement-list{flex:1;justify-content:space-evenly;gap:calc(8 * var(--mm));}
+#page-27 .enablement-row{min-block-size:calc(42 * var(--mm));border-inline-start:calc(2 * var(--mm)) solid var(--brand-teal);background:var(--brand-white);}
+#page-27 .enablement-row .cp-stack{flex:1;}
+/* Explicit parent connector, separate advisory node; no new reporting relation. */
+.org-tree .org-branches::after{content:"";position:absolute;inset-inline-start:50%;inset-block-end:100%;block-size:calc(8 * var(--mm));border-inline-start:var(--connector) solid var(--page-rule);}
